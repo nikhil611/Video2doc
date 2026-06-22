@@ -1,0 +1,16 @@
+.env
+.env.local
+storage/uploads/
+storage/temp/
+docs_output/
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.db
+node_modules/
+.next/
+out/
+next-env.d.ts
+*.tsbuildinfo
+.DS_Store
